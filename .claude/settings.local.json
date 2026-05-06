@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 list *)",
+      "Bash(pip3 install *)",
+      "Read(//home/crh/miniconda3/envs/**)",
+      "Read(//home/crh/miniconda3/etc/profile.d/**)",
+      "Read(//home/crh/miniconda3/bin/**)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
